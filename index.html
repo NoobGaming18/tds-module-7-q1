@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>reveal.js</title>
+
+		<link rel="stylesheet" href="dist/reset.css">
+		<link rel="stylesheet" href="dist/reveal.css">
+		<link rel="stylesheet" href="dist/theme/black.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="plugin/highlight/monokai.css">
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+
+				<!-- Palakarinchadam and my mail -->
+				<section>Namaskaram! Swagatham! by 23f3003751@ds.study.iitm.ac.in</section>
+				
+
+				<!-- Markdown-->
+				<section data-markdown>
+				<textarea data-template>
+					## This is a Markdown slide
+
+					- Welcome to reveal.js
+
+					---
+
+					## This is a simple python code to print Namaskaram!
+
+					```python
+					def palakarinchi():
+						print("Namaskaram!")
+					```
+				</textarea>
+				</section>
+
+				<!--code with fragments and animations-->
+				<section>
+				<h2>Reveal.js can handle the below things</h2>
+
+				<ul>
+					<li class="fragment">Markdown</li>
+					<li class="fragment">Programs and code snippets</li>
+					<li class="fragment fade-up">It can even perform animations to specific part of a website.</li>
+				</ul>
+				</section>
+
+				<!--Syntax highlighting-->
+				<section>
+					<h1> Syntax highlighting </h1>
+				<pre><code class="python" data-line-numbers="1-2|4,6-7|9">
+				import pandas as pd
+				import seaborn as sns
+
+				# Load data
+				data = pd.read_csv('data.csv')
+
+				# Create visualization
+				sns.scatterplot(data=data, x='x', y='y')
+				</code></pre>
+				</section>
+
+				<!--Maths equations and financial formulas -->
+				<section>
+				<h2>Statistical Formula</h2>
+				\[P(A|B) = \frac{P(B|A)P(A)}{P(B)}\]
+				</section>
+				// Speaker notes
+				<section>
+				<section data-markdown>
+				<textarea data-template>
+					## What I learned today: 
+
+					- What is Reveal.js?
+					- How create good presentations using Reveal.js
+					- How to add custom plugins to Reveal.js and add or remove them
+				</textarea>
+				</section>
+
+				<aside class="notes">Speaker notes visible in presenter view</aside>
+				</section>;
+		</div>
+
+		<script src="dist/reveal.js"></script>
+		<script src="plugin/notes/notes.js"></script>
+		<script src="plugin/markdown/markdown.js"></script>
+		<script src="plugin/highlight/highlight.js"></script>
+		<script src ="plugin/math/math.js"></script>
+		<script src="plugin/zoom/zoom.js"></script>
+		<script src="plugin/search/search.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				hash: true,
+
+				// Learn about plugins: https://revealjs.com/plugins/
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ,RevealMath.KaTeX]
+			});
+		</script>
+	</body>
+</html>
